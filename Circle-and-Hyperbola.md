@@ -16,6 +16,7 @@ As $\theta$ changes, the magnitude remains fixed while the direction changes.
 
 This closed geometry provides the starting structure.
 
+
 ## 2. Normalization by cos θ
 
 The same identity can be reorganized without introducing a new geometric assumption.
@@ -46,6 +47,7 @@ $$\sec^2\theta-\tan^2\theta=1.$$
 
 This is the standard unit-hyperbola relation.
 
+
 ## 3. The Hyperbolic Representation
 
 The corresponding hyperbolic coordinates can therefore be written as:
@@ -69,6 +71,7 @@ $$(\tan\theta,\sec\theta)$$
 are expressed using the same $\theta$.
 
 The relation can therefore be followed directly from the circle to the hyperbola through the existing trigonometric identities.
+
 
 ## 4. Two Hyperbolic Branches
 
@@ -97,6 +100,7 @@ Both branches belong to the same relation:
 $$\sec^2\theta-\tan^2\theta=1.$$
 
 The two-sided structure will become important later when phase direction and unfolding are considered.
+
 
 ## 5. Divergence and the Open Structure
 
@@ -129,6 +133,7 @@ the hyperbolic representation is undefined.
 Thus a bounded circular phase relation is associated with an unbounded hyperbolic representation.
 
 This closed-to-open relationship is the geometric feature that motivates the unfolding interpretation developed in the later sections.
+
 
 ## 6. A Geometric Correspondence
 
