@@ -1,34 +1,47 @@
-HeyJin Theory Phase Unfolding Theory 
+### # HeyJin Theory / Phase Unfolding Theory
 
-HeyJin Theory is a geometric research framework that explores whether physical relations can be reorganized through phase coordinates, phase relations, and geometric unfolding.
+HeyJin Theory is a geometric research framework that explores whether observable physical relations can be reorganized through phase coordinates, phase relations, and geometric unfolding.
 
 The central question is:
 
 Can observable physical relations be understood as unfolded expressions of an underlying phase structure?
 
-The research does not begin by introducing new physical laws. It starts from existing geometry and mathematics, follows the relations already present, and asks what physical structures can be reconstructed from them.
+The research begins with existing geometry and mathematical relations rather than by introducing new physical laws. It follows the structures already present in circular phase geometry, trigonometric relations, and hyperbolic geometry, and examines how known physical relations may be reconstructed from them.
 
-Research Map Phase Geometry Phase coordinate Closed circular phase structure Relative phase difference Direction and symmetry Multiple phase components Phase Unfolding Circle and hyperbola sin θ, cos θ, tan θ, sec θ Open and closed structures Hyperbolic branches Structural orientation Relativity Proper time Relative velocity Lorentz factor Energy and momentum Schwarzschild geometry Gravitational phase relations Waves and Quantum Structure Complex exponential representation Wave phase Retained phase Helicity and spin 2π and 4π structural relations Uncertainty and tunneling Three-Phase Geometry 
+A central distinction is made between a closed phase structure and its unfolded representation. The current research investigates how directional information is preserved through this transition and how multiple phase components may acquire different roles during unfolding.
 
-Current research begins from three independent phase directions and examines how their roles change through unfolding.
+## Research Structure
+# Phase Geometry
+Phase coordinates, closed circular structure, direction, symmetry, and multiple phase components.
 
-Key questions include:
+# Phase Unfolding
+The geometric relation between the circle and hyperbola, including the transition from (sinθ,cosθ) to (tanθ,secθ).
 
-Which phase component unfolds? Which phase components remain closed? How is directional information preserved? How do open wave structures become closed matter structures? Time-State Data Representation 
+# Three-Phase Structure
+A three-phase starting structure and the different roles that phase components may take during unfolding.
 
-The same structural approach is being tested in multidimensional data analysis.
+# Relativity
+Relative phase difference Δθ, proper time, relative velocity, Lorentz factor, energy, momentum, and their geometric relations.
 
-Instead of treating data as independent values:
+# Matter and Particle Structure
+Ongoing investigation of whether closed and partially unfolded phase configurations can be related to charge, mass, light, and matter.
 
-s(t₁) → s(t₂) → s(t₃) → ...
+# Open Questions
+Structural questions that remain unresolved and provide directions for further research.
 
-is used to examine:
 
-State trajectories Transition points Direction of change Propagation between variables Stability and departure from stable structure Current Open Questions What distinguishes wave structure from matter closure? How are phase direction, helicity, spin, and electric charge related? Why do electrons and quarks share spin-1/2 while carrying different charges? Can 1/3 and 2/3 charge structures emerge from three-phase geometry? How does matter–antimatter symmetry arise from phase direction? Can cosmological geometry be interpreted as a spatial representation of phase unfolding? Can time-state representation reveal structures that conventional data analysis misses? Research Principle 
+## Current Research Direction
 
-Observation → Relation → Structure → Verification
+The present work focuses on a three-phase structure in which one component undergoes hyperbolic unfolding while other phase degrees of freedom remain available.
 
-The objective is not to force physical phenomena into a predetermined theory.
+Both +θ and −θ branches are treated as parts of the same unfolding geometry rather than as independent constructions.
 
-The objective is to follow the geometry, preserve what is already known, identify where the structure succeeds or fails, and leave the result open to independent verification.
+The immediate questions are:
 
+# What does the unfolding process determine?
+
+# Which phase directions remain free after the hyperbolic branch is selected?
+
+# Can combinations of these remaining phase directions generate stable structures corresponding to observable physical states?
+
+The research proceeds by following the geometry first and comparing the resulting structures with established physical observations afterward.
