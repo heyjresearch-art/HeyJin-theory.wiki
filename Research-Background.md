@@ -1,4 +1,3 @@
-## Research Background
 
 HeyJin Theory / Phase Unfolding Theory developed through a continuing investigation of a simple geometric relationship.
 
