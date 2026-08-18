@@ -23,14 +23,14 @@ A three-phase starting structure and the different roles that phase components m
 ### Relativity
 Relative phase difference Δθ, proper time, relative velocity, Lorentz factor, energy, momentum, and their geometric relations.
 
-##3 Matter and Particle Structure
+### Matter and Particle Structure
 Ongoing investigation of whether closed and partially unfolded phase configurations can be related to charge, mass, light, and matter.
 
-### Open Questions
+## Open Questions
 Structural questions that remain unresolved and provide directions for further research.
 
 
-### Current Research Direction
+## Current Research Direction
 
 The present work focuses on a three-phase structure in which one component undergoes hyperbolic unfolding while other phase degrees of freedom remain available.
 
