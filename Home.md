@@ -1,4 +1,4 @@
-### # HeyJin Theory / Phase Unfolding Theory
+# HeyJin Theory / Phase Unfolding Theory
 
 HeyJin Theory is a geometric research framework that explores whether observable physical relations can be reorganized through phase coordinates, phase relations, and geometric unfolding.
 
@@ -11,26 +11,26 @@ The research begins with existing geometry and mathematical relations rather tha
 A central distinction is made between a closed phase structure and its unfolded representation. The current research investigates how directional information is preserved through this transition and how multiple phase components may acquire different roles during unfolding.
 
 ## Research Structure
-# Phase Geometry
+### Phase Geometry
 Phase coordinates, closed circular structure, direction, symmetry, and multiple phase components.
 
-# Phase Unfolding
+### Phase Unfolding
 The geometric relation between the circle and hyperbola, including the transition from (sinθ,cosθ) to (tanθ,secθ).
 
-# Three-Phase Structure
+### Three-Phase Structure
 A three-phase starting structure and the different roles that phase components may take during unfolding.
 
-# Relativity
+### Relativity
 Relative phase difference Δθ, proper time, relative velocity, Lorentz factor, energy, momentum, and their geometric relations.
 
-# Matter and Particle Structure
+##3 Matter and Particle Structure
 Ongoing investigation of whether closed and partially unfolded phase configurations can be related to charge, mass, light, and matter.
 
-# Open Questions
+### Open Questions
 Structural questions that remain unresolved and provide directions for further research.
 
 
-## Current Research Direction
+### Current Research Direction
 
 The present work focuses on a three-phase structure in which one component undergoes hyperbolic unfolding while other phase degrees of freedom remain available.
 
@@ -38,10 +38,10 @@ Both +θ and −θ branches are treated as parts of the same unfolding geometry 
 
 The immediate questions are:
 
-# What does the unfolding process determine?
+**What does the unfolding process determine?**
 
-# Which phase directions remain free after the hyperbolic branch is selected?
+**Which phase directions remain free after the hyperbolic branch is selected?**
 
-# Can combinations of these remaining phase directions generate stable structures corresponding to observable physical states?
+**Can combinations of these remaining phase directions generate stable structures corresponding to observable physical states?**
 
 The research proceeds by following the geometry first and comparing the resulting structures with established physical observations afterward.
