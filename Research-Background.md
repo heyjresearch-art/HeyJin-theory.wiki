@@ -7,6 +7,7 @@ Circle–Hyperbola Geometry → Wave Structure → Phase Unfolding → Phase Geo
 
 This sequence represents the structural organization of the current theory. It is not identical to the chronological order in which the research was first published.
 
+
 ## 1. Circle and Hyperbola
 
 The geometric starting point is the unit-circle identity:
@@ -45,6 +46,7 @@ This raises the first structural question:
 
 What does this geometric relationship between the closed circle and the open hyperbola represent?
 
+
 ## 2. Wave Structure
 
 The next stage examines the complex exponential:
@@ -67,6 +69,7 @@ DOI: 10.5281/zenodo.20685845
 
 Although the wave study was published first, the present framework places the underlying circle–hyperbola geometry before the wave interpretation in its structural organization.
 
+
 ## 3. Phase Unfolding
 
 The circle and hyperbola share the same phase parameter $\theta$, but their geometric structures are different.
@@ -88,6 +91,7 @@ Instead, the research asks how the same phase relation appears when the closed c
 The central question becomes:
 
 What is preserved, and what changes, when a closed phase relation is unfolded into an open hyperbolic structure?
+
 
 ## 4. Phase Coordinate
 
@@ -125,6 +129,7 @@ Hyperbolic representation: $(\tan\theta,\sec\theta)$
 
 The same phase coordinate can therefore be followed through different geometric representations.
 
+
 ## 5. From One Phase to Three Phases
 
 The current stage of the research extends this reasoning beyond a single phase component.
@@ -140,6 +145,7 @@ The present investigation considers a structure in which one part of the phase r
 This produces the current research question:
 
 If three phase components are present before unfolding, which phase information is fixed by the hyperbolic unfolding and which phase directions remain free?
+
 
 ## 6. Present Research Program
 
