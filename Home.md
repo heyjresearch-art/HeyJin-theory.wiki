@@ -12,7 +12,7 @@ The central structure developed so far is:
 
 Circle–Hyperbola Geometry → Wave Structure → Phase Unfolding → Phase Geometry → Three-Phase Structure → Relativistic and Quantum Relations → Phase Direction → Discrete Charge Ratios → Composite Phase Structure
 
-# Research Approach
+###  Research Approach
 
 The research begins from the geometry of the unit circle:
 
@@ -29,11 +29,11 @@ This relationship motivates the interpretation of phase unfolding: a closed circ
 From this starting point, the research asks what information is determined by unfolding, what phase degrees of freedom remain, and how their directional organization may appear in observable physical relations.
 
 ## Research Map
-# 1. Research Background
+### 1. Research Background
 
 Introduces the development of the research and the structural sequence connecting circle–hyperbola geometry, waves, phase unfolding, multiple phase components, and physical relations.
 
-# 2. Circle and Hyperbola
+### 2. Circle and Hyperbola
 
 Examines the geometric relation between:
 
@@ -45,7 +45,7 @@ $$ \sec^2(\theta)-\tan^2(\theta)=1 $$
 
 through the same phase coordinate θ.
 
-# 3. Wave Structure
+### 3. Wave Structure
 
 Examines the complex exponential:
 
@@ -53,19 +53,19 @@ $$ e^{i\theta}=\cos(\theta)+i\sin(\theta) $$
 
 as a closed rotational phase structure and connects this interpretation with the first published study in the research program.
 
-# 4. Phase Unfolding
+### 4. Phase Unfolding
 
 Develops the geometric interpretation of the transition from a closed circular phase relation to an open hyperbolic representation.
 
 The framework distinguishes the original phase coordinate θ from the hyperbolic coordinate generated after unfolding.
 
-# 5. Phase Geometry
+### 5. Phase Geometry
 
 Distinguishes phase coordinate, phase direction, phase state, and phase structure.
 
 It also examines CW/CCW orientation and relative phase difference as directional relations within the phase structure.
 
-# 6. Three-Phase Structure
+### 6. Three-Phase Structure
 
 Extends the framework to three mutually orthogonal phase directions:
 
@@ -81,7 +81,7 @@ Open Phase Progression + Retained Closed Phase Structure
 
 The connected geometry also distinguishes ordinary 2π phase periodicity from a 4π structural return of the complete circular–unfolded trajectory.
 
-# 7. Relativity
+### 7. Relativity
 
 Examines whether several relations of special relativity can be organized through a single relative phase difference Δθ.
 
@@ -93,7 +93,7 @@ The same circular phase difference can therefore be related to an unfolded hyper
 
 The research has also extended this representation to selected Schwarzschild relations in general relativity.
 
-# 8. Quantum Mechanics Connection
+### 8. Quantum Mechanics Connection
 
 The three-phase framework distinguishes between the unfolding of a background phase structure and phase organization within that background.
 
@@ -107,7 +107,7 @@ Retained Closed Phase → Relative Phase Relation → Observable Effect
 
 The connected phase geometry also produces a 4π structural return. This is compared with known 4π rotational properties in quantum mechanics as a structural correspondence; the shared periodicity alone does not establish physical identity.
 
-# 9. Phase Direction and Discrete Charge Ratios
+### 9. Phase Direction and Discrete Charge Ratios
 
 The latest stage follows the directional information that remains after Phase Unfolding.
 
@@ -125,7 +125,7 @@ Phase Unfolding → Directional Configuration → Discrete Charge Ratios
 
 Geometric multiplicity is distinguished from physical formation probability.
 
-# 10. Closure and Composite Phase Structure
+### 10. Closure and Composite Phase Structure
 
 The charge-ratio analysis introduces an additional distinction:
 
@@ -169,7 +169,7 @@ Three-Phase Structure → Open and Retained Phase Components → Phase Direction
 
 The next questions concern whether the remaining directional organization of closed and composite phase structures can reproduce additional established particle and interaction relations without introducing a separate geometric mechanism for each phenomenon.
 
-# Research Principle
+### Research Principle
 
 The guiding principle of the research is:
 
